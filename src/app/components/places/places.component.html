@@ -1,0 +1,32 @@
+
+<div class="locations-container">
+  <h1 class="main-title">Explore Egypt's Wonders</h1>
+  
+  <div class="location-grid">
+    @for (item of places; track $index) {
+
+        <div  class="location-card">
+          <div class="location-image">
+            <img [src]="'./' + item.imagesUrl[0]" [alt]="item.name">
+          </div>
+          <div class="location-info">
+         <h2>{{ item.name.charAt(0).toUpperCase() + item.name.slice(1) }}</h2>
+
+            <div class="location-meta">
+              <span class="category-badge">{{item.category}}</span>
+              <span class="price">${{item.ticketPrice}}</span>
+         
+            </div>
+            <p class="description">{{item.description.split(' ').slice(0, 4).join(' ')}}</p>
+            <div class="location-details">
+              <p><i class="fas fa-map-marker-alt "></i> <span class=""><strong>{{item.address.charAt(0).toUpperCase() + item.address.slice(1)}}</strong> </span>   ,<span class="text-muted">{{item.city.charAt(0).toUpperCase() + item.city.slice(1)}}</span> </p>
+              <p><i class="fas fa-phone "></i> <span class="phone">{{item.phone}} </span></p>
+                   <!-- <span class="">Allowed ticket :{{item.maxNumberOfTicket}}</span>
+                   <div class="">Min ticket :{{item.minNumberOfTicket}}</div> -->
+            </div>
+            <button class=" btn btnbooking w-100 " (click)="goToPlaceDetails(item.id)">Booking Now</button>
+          </div>
+        </div>
+    }
+  </div>
+</div>

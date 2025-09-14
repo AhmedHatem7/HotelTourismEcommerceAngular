@@ -1,0 +1,58 @@
+.body{
+    padding-bottom: 30px;
+}
+.booking-place-form {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px 25px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.booking-place-form label {
+  font-weight: 600;
+  margin-top: 12px;
+  display: block;
+  color: #333;
+}
+
+
+.booking-place-form select {
+  margin-top: 6px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+
+.booking-place-form input:focus,
+.booking-place-form select:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+
+.booking-place-form button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+}
+
+
+.booking-place-form button:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-1px);
+}
+
+
+.booking-place-form button:active {
+  transform: translateY(0);
+}

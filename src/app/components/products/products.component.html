@@ -1,0 +1,81 @@
+
+  @if (isLoading) {
+<div class="isload">
+    <i class="fa-solid fa-spinner"></i>
+    </div>
+}
+
+
+@if (products.length>0)
+ {
+
+   <section class="KeepShopping  pt-2  ">
+     <div class="container KeepShoppingcontainer  ">
+       <div class="d-flex justify-content-between  align-items-center">
+         
+         <h3 class="ms-2 mt-2 "> <span class="text-muted">Shopping For : </span><strong>{{products[0].categoryName}}</strong></h3>
+         
+       </div>
+   <div class="d-flex flex-wrap ">
+           @for (item of products; track $index) {
+             <div class="">
+              
+               <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border border-1 " >
+                
+                   <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top" alt="{{item.name}}">
+           
+   
+                   <div class="sale">-10%</div>
+                  <div class="card-body">
+                  
+                   <p class="card-text description">{{item.description.split(' ').slice(0,2 ).join(' ')}}...</p>
+                   <div class="Price">EGP {{item.price}}</div>
+                  <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                 <button type="button" class="btn shadow-sm    w-100 AddToCart" data-bs-toggle="modal" data-bs-target="#exampleModal">
+    <div class="d-flex justify-content-between align-items-center">
+ <div> Add To Cart</div>
+               <div><i class="fa-solid fa-cart-shopping"></i></div>
+                </div>
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Add to Cart <span class="car">🛒</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h5>Choose Quantity</h5>
+        <div class="quantity-selector d-flex align-items-center">
+          <button class="btn  increseAndDecreseBtn" (click)="decreaseQuantity()">-</button>
+           <span class="fs-5 fw-bold ms-2">{{ selectedQuantity }}</span>
+          <button class="btn  ms-2 increseAndDecreseBtn" (click)="increaseQuantity(item)">+</button>
+        </div>
+        <p class="mt-3">Total Price: EGP <span class="Price">{{ (item.price * selectedQuantity).toFixed(2) }}</span></p>
+      </div>
+      <div class="modal-footer">
+        
+        <button type="button" class="btn AddToCart" data-bs-dismiss="modal" (click)="AddItemTocart(item)">Confirm</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+              
+          
+                  
+                   </div>   
+                      </div>
+                         </div>   
+   
+                   }
+        </div>
+     </div>
+      </section>
+}
+@else {
+  <div class="NoItem"><h3>No Items in this category </h3></div>
+}

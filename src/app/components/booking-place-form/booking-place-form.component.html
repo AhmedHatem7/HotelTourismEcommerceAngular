@@ -1,0 +1,51 @@
+
+
+<div class="row container border border-1 shadow-sm m-auto">
+
+<div class="col-md-6 ">
+ 
+<img [src]="'./'+place.imagesUrl[0]" class="w-100" alt="">
+</div>
+
+<div class="col-md-6 ">
+     <h2 class="text-center fomrTitle mt-2">Hotelier</h2>
+     <p class="text-muted text-center">Booking your ticket Now</p>
+<form class="booking-place-form form-control  py-2  w-75 m-auto mt-5" [formGroup]="booking" (ngSubmit)="onSubmit()">
+    <label for="date">
+     visited Date
+    </label>
+    <input type="datetime-local" id="date" formControlName="date" class="form-control" required>
+     <div *ngIf="booking.get('date')?.hasError('required')&&booking.get('date')?.touched">
+<div class="alert alert-danger mt-1 w-100">
+   Visited time is required
+  </div>
+</div>
+  <div *ngIf="booking.hasError('fromAfterNow') && booking.get('date')?.touched"
+         class="alert alert-danger">
+       visited date must be after current time
+    </div>
+     <label for="ticketCount">
+     Number of ticket
+    </label>
+    <input type="number" id="ticketCount" formControlName="ticketCount" class="form-control" >
+    <div class="text-muted">Number of ticket Must be in {{minBookingTicket}} and {{MaxBookingTicket}}!</div>
+     <div *ngIf="booking.get('ticketCount')?.hasError('required')&&booking.get('ticketCount')?.touched">
+<div class="alert alert-danger mt-1 w-100">
+   ticket Number is required
+  </div>
+</div>
+<div *ngIf="booking.get('ticketCount')?.hasError('min')&&booking.get('ticketCount')?.touched">
+<div class="alert alert-danger mt-1 w-100">
+    Min Ticket Number is 1
+  </div>
+</div>
+<div *ngIf="booking.get('ticketCount')?.hasError('max')&&booking.get('ticketCount')?.touched">
+<div class="alert alert-danger mt-1  w-100">
+    Max Ticket Number is {{place.maxNumberOfTicket}}
+  </div>
+</div>
+    <button class="btn mt-2 btn-primary d-block ms-auto">Booking</button>
+</form>
+</div>
+
+</div>

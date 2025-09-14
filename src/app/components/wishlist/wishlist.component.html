@@ -1,0 +1,53 @@
+@if (isloagding) {
+  
+<div class="isload">
+    <i class="fa-solid fa-spinner"></i>
+    </div>
+
+}
+
+@if (wishlist.length>0) {
+
+  <section class="KeepShopping  pt-2  ">
+    <div class="container KeepShoppingcontainer  ">
+      <div class="container">
+         <div class="d-flex justify-content-between  align-items-center">
+        
+        <h3 class="ms-2 mt-2">Keep Shopping For</h3>
+       
+         <button class="btn btn-danger mt-2" (click)="deleteWithlist()"> Remove wishlist</button>
+         
+      </div>
+      </div>
+     
+  <div class="d-flex flex-wrap ">
+          @for (item of wishlist; track $index) {
+            <div class="">
+             
+              <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border border-1 " (click)="getProductDetails(item.productId)" >
+               
+                  <img [src]="'http://localhost:5158' + item.product.images[0].imageUrl"  class="card-img-top" alt="{{item.product.name}}">
+          
+     <div class="Heart2" (click)="deleteIteminWishlist(item.productId,$event)"> <i class="fa-solid fa-heart "></i></div>  
+                  <div class="sale">-10%</div>
+
+                 <div class="card-body">
+               
+                  <p class="card-text description">{{item.product.description.split(' ').slice(0,2 ).join(' ')}}...</p>
+                  <div class="Price">EGP {{item.product.price}}</div>
+                 <del>   <div class="Priceselling"> EGP {{(item.product.price * 1.1).toFixed(2)}}</div> </del>
+               
+                 
+                  </div>   
+                     </div>
+                        </div>   
+  
+                  }
+       </div>
+    </div>
+     </section>
+
+    }
+    @else {
+      <div class="NoItem"><h3>No Items in wishList </h3></div>
+    }

@@ -1,0 +1,55 @@
+
+<div>
+<owl-carousel-o [options]="customOptions2" class="mt-4">
+    <ng-template carouselSlide><img src="./hotel1.jpg" class="sh" alt=""></ng-template>  
+    <ng-template carouselSlide><img src="./hotel2.jpg" class="sh" alt=""></ng-template>  
+    <ng-template carouselSlide><img src="./hotel3.jpg" class="sh" alt=""></ng-template>  
+    <ng-template carouselSlide><img src="./hotel4.jpg" class="sh" alt=""></ng-template>    
+    <ng-template carouselSlide><img src="./hotel5.jpg" class="sh" alt=""></ng-template>  
+    <ng-template carouselSlide><img src="./hotel7.jpg" class="sh" alt=""></ng-template>  
+    <ng-template carouselSlide><img src="./hotel1.jpg" class="sh" alt=""></ng-template>  
+    <ng-template carouselSlide><img src="./hotel8.jpg" class="sh" alt=""></ng-template>  
+   
+    
+  </owl-carousel-o>
+</div>
+ 
+<div>
+    <div class="row d-flex justify-content-center align-items-center mt-4">
+        <div class="col-md-4">
+            <input type="text" class="form-control py-1" placeholder="Search for hotels..." >
+        </div>
+         <div class="col-md-4">
+            <input type="text" class="form-control ms-2 py-1" placeholder="Search for city..." >
+            
+        </div>
+        <div class="col-md-2 ms-3 ">
+            <button class="btn btn-primary py-1 px-2">Filter</button>
+            <button class="btn btn-secondary p-1 ms-2">Reset</button>
+        </div>
+       
+    </div>
+</div>
+ 
+<div class="row mt-4 container mx-auto">
+   
+@for (item of Hotels; track $index) {
+ <div class="col-md-4">
+     <div class="card">
+        <img [src]="'./'+item.hotelImages[0]" alt="Card Image" class="card-img">
+        <div class="card-content">
+            <div class="d-flex justify-content-between align-items-center">
+                <div><h3 class="card-title">{{item.name}}</h3></div>
+            <div class="stat">{{item.status}}</div>
+            </div>
+            <p class="card-text ">{{item.description.split(' ').slice(0, 7).join(' ')}}</p>
+            <p class="card-text">  <i class="fas fa-map-marker-alt"></i>:<strong>{{item.city}} </strong>, {{item.address}}</p>
+            <p class="card-text"><i class="fas fa-phone"></i> <strong>{{item.phone}}</strong></p>
+
+            <a  class="card-btn" (click)="hotelDetails(item.id)">Learn More</a>
+        </div>
+    </div>
+ </div>
+
+}
+</div>

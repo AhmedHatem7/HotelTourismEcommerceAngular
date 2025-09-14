@@ -1,0 +1,68 @@
+<div class="hotel-container">
+  <div class="hotel-header">
+    <h1>{{ hotel.name }} <span class="stars">★★★★★★★</span></h1>
+    <div class="location">
+      <i class="fas fa-map-marker-alt"></i>
+      {{ hotel.city }} • {{ hotel.latitude }}, {{ hotel.longitude }}
+    </div>
+    <div>{{ hotel.status }}</div>
+  </div>
+
+  <div class="hotel-main">
+    <!-- Main Hotel Image -->
+    <div class="hotel-image-gallery">
+      <div class="main-image">
+        <img [src]="'./' + hotel.hotelImages[0]" alt="{{ hotel.name }}">
+      </div>
+    </div>
+
+    <!-- Hotel Description -->
+    <div class="hotel-info">
+      <h2>About {{ hotel.name }}</h2>
+      <p>{{ hotel.description }}</p>
+      
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <p><i class="fas fa-phone"></i> {{ hotel.phone }}</p>
+        <p><i class="fas fa-map-pin"></i> {{ hotel.address }}</p>
+      </div>
+    </div>
+    <!-- Rooms Section -->
+     <!-- Rooms Section -->
+    <section class="available-rooms-section">
+      <h2 class="cap-title">Available Rooms</h2>
+
+      <div class="container">
+        <div class="row g-4">
+        @for (room of hotel.hotelRooms; track $index) 
+        {
+
+       @if (room.status=='Available') 
+       {
+    <div  class="col-md-4">
+            <div class="card room-card shadow-sm h-100">
+              <div class="room-img-container">
+                <img 
+                  [src]="'./'+ room.roomImages[0]"
+                  class="room-img"
+                  alt="Room image">
+              </div>
+    
+              <div class="card-body">
+                <h5 class="card-title">{{ room.description }}</h5>
+                <p class="card-text text-muted">
+                  ${{ room.pricePerNight }} <span class="text-sm">/night</span>
+                </p>
+                <button class="btn-primary mt-auto w-100" (click)="gotoBookingForm(room.id)">Book Now</button>
+              </div>
+            </div>
+          </div>
+       }
+        }
+    </div>
+  </div>
+</section>
+
+
+  </div>
+

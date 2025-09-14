@@ -1,0 +1,288 @@
+@if (isLoading) {
+<div class="isload">
+    <i class="fa-solid fa-spinner"></i>
+    </div>
+}
+
+<div class="productDetailsBody">
+     <div class="thirdNavbar shadow-sm">
+        <div class="container ">
+           <div class="row">
+             <div class="col-md-2 d-flex justify-content-center align-items-center">
+     <p class="jumiaThirsNavTitle mt-3  ">JUMIA</p>
+    <div class="thirdNavImage mb-2 ms-1">
+        <img src="./-jfaa.png" class="w-100" alt="">
+    </div>  
+        
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-6 d-flex  align-items-center mb-2 justify-content-center ">
+                <input type="text" placeholder="Search Product,Search By Category" class="w-75 p-2 rounded rounded-2  ">
+                <button class="btn SearchBtn p-2 ms-2 shadow-sm">Search</button>
+            </div>
+                        <div class="col-md-1"></div>
+                          <div class="col-md-2 d-flex justify-content-center align-items-center">
+     <p class="jumiaThirsNavTitle mt-3  ">JUMIA</p>
+    <div class="thirdNavImage mb-2 ms-1">
+        <img src="./-jfaa.png" class="w-100" alt="">
+    </div>  
+        
+            </div>
+           </div>
+        </div>
+    </div>
+ <section class=" mt-3">
+    <div class="container DetailsContainer ">
+        <div class="row rowbg ">
+
+            <div class="col-md-9 LargeRightPart">
+               <div class="row  shadow-sm h-100 ">
+                <div class="col-md-5 image ">
+             <div class="mainImage  mt-2">
+  @if (activeImageUrl=="") {
+      <img [src]="'http://localhost:5158' + product.images[0].imageUrl" class="w-100" alt="{{product.name}}">
+  }
+  @else {
+      <img [src]="'http://localhost:5158' + activeImageUrl" class="w-100" alt="{{product.name}}">
+  }
+</div>
+
+<div class="smallImages  d-flex justify-content-start align-items-center ms-3 mt-5 pb-3">
+  @for (imagesm of product.images; track $index) {
+    <div class="oneSmallImage" 
+         (click)="activeImage(imagesm.imageUrl)">
+         
+      <img [src]="'http://localhost:5158' + imagesm.imageUrl" 
+           alt="{{product.name}}" 
+           class="w-100"
+           [class.active]="activeImageUrl === imagesm.imageUrl 
+                           || (activeImageUrl=='' && $index==0)">
+    </div>
+  }
+</div>
+
+
+                </div>
+                <div class="col-md-7 data h-100  mt-2">
+        <div class="d-flex justify-content-between align-items-center mt-2">
+            <div class="OffialStore">Offial Store</div>
+            <div>
+                 @if(product.inWishList) {
+              <div class="heartIcon" (click)="deleteIteminWishlist(product.id,$event,product)"> <i class="fa-solid fa-heart "></i></div>  
+
+                    
+                } @else {
+                   <div class="heartIcon" (click)="AddTowishList(product.id,$event)"><i class="fa-regular fa-heart" ></i></div>
+                    
+                }
+            </div>
+            <!-- <div class ="heartIcon"><i class="fa-regular fa-heart"></i></div> -->
+          
+        </div>
+
+         <div class="productDescription">{{product.description}}</div>
+         <div class="textType mt-1">product Type<span class="productType">: {{product.categoryName}}</span></div>
+          <div class="linee2"></div>
+            <div class="price d-flex justify-content-start align-items-center mt-2">
+              
+                <div class="priceValue">EGP {{product.price}}</div>
+                 <del class="text-muted ms-1 mt-2">EGP  {{(product.price*1.1).toFixed(0)}}</del>
+                  <div class="sale">-10%</div>
+                </div> 
+                <div class="d-flex justify-content-start align-items-center mt-2">
+                    <div class="IconEX">!</div>
+                    <div class="itemsLeft ms-1"><span class="">{{product.quantityInStock}}</span> units left</div>
+                </div>
+        <div class="delivery mt-2">Free delivery 5 days to any place</div>
+            <div class="linee2 mt-2"></div>
+            <h6 class="mt-1">Share the product Now</h6>
+            <div class="  d-flex justify-content-start align-items-center mt-1">
+                <div class="facebook social"><i class="fab fa-facebook-f"></i></div>
+                <div class="twitter social ms-2"><i class="fab fa-twitter"></i></div>
+                <div class="instagram social ms-2"><i class="fab fa-instagram"></i></div>
+                <div class="whatsapp social ms-2"><i class="fab fa-whatsapp"></i></div>
+
+            </div>
+             
+     
+      
+     
+              <div class="linee2 "></div>
+            
+            
+            <!-- Button trigger modal -->
+<button type="button" class="btn shadow-sm    w-100 AddToCart" data-bs-toggle="modal" data-bs-target="#exampleModal">
+    <div class="d-flex justify-content-between align-items-center">
+ <div> Add To Cart</div>
+               <div><i class="fa-solid fa-cart-shopping"></i></div>
+                </div>
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Add to Cart <span class="car">🛒</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h5>Choose Quantity</h5>
+        <div class="quantity-selector d-flex align-items-center">
+          <button class="btn  increseAndDecreseBtn" (click)="decreaseQuantity()">-</button>
+           <span class="fs-5 fw-bold ms-2">{{ selectedQuantity }}</span>
+          <button class="btn  ms-2 increseAndDecreseBtn" (click)="increaseQuantity()">+</button>
+        </div>
+        <p class="mt-3">Total Price: EGP <span class="Price">{{ (product.price * selectedQuantity).toFixed(2) }}</span></p>
+      </div>
+      <div class="modal-footer">
+        
+        <button type="button" class="btn AddToCart" data-bs-dismiss="modal" (click)="AddItemTocart()">Confirm</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                </div> 
+
+               </div>
+               
+            </div>
+
+            <div class="col-md-3 parent ">
+   <aside class="categories shadow-sm  rounded rounded-1">
+    <p class="ms-2"><i class=" fas fa-tshirt text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(1)" >Fashion</span></p>
+    <p class="ms-2"><i class=" fas fa-tablet-alt text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(2)">Phones & Tablets</span></p>
+    <p class="ms-2"><i class=" fas fa-spa text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(4)">Health & Beauty </span></p>
+    <p class="ms-2"><i class=" fas fa-couch text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(5)">Home & Furniture</span></p>
+    <p class="ms-2"><i class=" fas fa-wrench text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(6)">Televisions & Audio</span></p>
+    <p class="ms-2"><i class=" fas fa-baby text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(7)">Baby Products </span></p>
+    <p class="ms-2"><i class=" fas fa-headphones text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(8)">Computing</span></p>
+    <p class="ms-2"><i class=" fas fa-shopping-bag text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(9)">Supermarket </span></p>
+    <p class="ms-2"><i class=" fas fa-th-list text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(10)">Other categories </span></p>
+    
+  </aside>
+            </div>
+
+        </div>
+        <div class="linee"></div>
+    </div>
+ </section>
+    @if (wishlist.length>0) {
+      
+      <section class="KeepShopping  pt-2  ">
+       <div class="container KeepShoppingcontainer  ">
+         <div class="d-flex justify-content-between  align-items-center">
+           
+           <h3 class="ms-2 mt-2">Keep Shopping For</h3>
+             <div class="seeMore mt-2" (click)=" navigateTowishlist()"><a>See All ></a></div> 
+            
+         </div>
+       
+     <div class="d-flex ">
+             @for (item of wishlist.slice(0,5); track $index) {
+               <div class="">
+                 <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border border-1 " (click)="getProductDetails(item.productId)">
+                  
+                     <img [src]="'http://localhost:5158' + item.product.images[0].imageUrl"  class="card-img-top " alt="{{item.product.name}}">
+                     <div class="sale">-10%</div>
+                    <div class="card-body">
+                    
+                     <p class="card-text description">{{item.product.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                     <div class="Price">EGP {{item.product.price}}</div>
+                    <del>   <div class="Priceselling"> EGP {{(item.product.price * 1.1).toFixed(2)}}</div> </del>
+                     
+                    
+                     </div>   
+                        </div>
+                           </div>   
+     
+                     }
+          </div>
+       </div>
+        </section>
+    }
+
+   <section class="KeepShopping  pt-2  ">
+  <div class="container KeepShoppingcontainer  ">
+    <div class="d-flex justify-content-between  align-items-center">
+      
+      <h3 class="ms-2 mt-2">Things For You</h3>
+        <div class="seeMore mt-2"><a>See All ></a></div> 
+       
+    </div>
+<div class="d-flex ">
+        @for (item of ProductsByCategory.slice(0,5); track $index) {
+          <div class="">
+            <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border border-1 " (click)="getProductDetails(item.id)">
+             
+                <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top" alt="{{item.name}}">
+                <div class="sale">-10%</div>
+               <div class="card-body">
+               
+                <p class="card-text description">{{item.description.split(' ').slice(0, 4).join(' ')}}...</p>
+                <div class="Price">EGP {{item.price}}</div>
+               <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                 
+               
+                </div>   
+                   </div>
+                      </div>   
+
+                }
+     </div>
+  </div>
+   </section>
+
+
+ <!-- <section class="RelatedProducts pt-2 mt-4">
+  <div class="container RelatedProductsContainer">
+    <div class="d-flex justify-content-between align-items-center">
+      <h3 class="ms-2 mt-2">More in {{product.categoryName}}</h3>
+      <div class="seeMore mt-2"><a>See All ></a></div>
+    </div>
+
+    <div class="d-flex flex-wrap">
+      @for (item of ProductsByCategory.slice(0,5); track $index) {
+       
+        @if(item.id !== product.id) {
+          <div class="card shadow-sm mb-3 ms-2 border border-1 position-relative" style="width: 14rem;">
+          <img *ngIf="product?.images?.length" 
+     [src]="'http://localhost:5158' + item.images[0].imageUrl" class="w-100">
+       @for (imad of item.images; track $index) 
+       {
+            <img  
+                 [src]="'http://localhost:5158' + imad.imageUrl" 
+                 class="w-100" 
+                 alt="{{item.name}}"
+                 [class.active]="activeImageUrl === imad.imageUrl || (activeImageUrl=='' && $index==0)">
+       }
+            <div class="sale">-10%</div>
+
+            <div class="card-body">
+              <h6 class="card-title">{{item.name}}</h6>
+              <p class="card-text description">
+                {{item.description.split(' ').slice(0, 6).join(' ')}}...
+              </p>
+              <div class="Price">EGP {{item.price}}</div>
+              <del>
+                <div class="Priceselling">EGP {{(item.price * 1.1).toFixed(0)}}</div>
+              </del>
+            </div>
+
+            <button class="btn btn-sm btn-outline-primary w-100 mt-1">
+              <i class="fa-solid fa-cart-shopping"></i> Add To Cart
+            </button>
+          </div>
+        }
+      }
+    </div>
+  </div>
+</section> -->
+
+
+
+</div> 
+
+   

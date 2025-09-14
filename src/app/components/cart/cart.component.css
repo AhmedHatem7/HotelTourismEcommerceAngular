@@ -1,0 +1,128 @@
+.cart-container {
+  padding: 30px;
+  background-color: #f4f7fa;
+ 
+}
+.title{
+    background-color: #f4f7fa; 
+}
+.cartTitle{
+    font-size: 40px;
+    font-weight: 600;
+    color: #28A745;
+
+
+}
+.room-card {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  transition: transform 0.3s ease;
+}
+
+.room-card:hover {
+  transform: scale(1.02);
+}
+
+.room-image {
+  flex: 1 1 300px;
+  max-width: 300px;
+  height: 220px;
+  object-fit: cover;
+  border-right: 1px solid #eee;
+}
+
+.room-details {
+  flex: 2 1 400px;
+  padding: 20px;
+}
+
+.room-details h4 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.room-details p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 15px;
+}
+
+.room-details .price {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+.totalText{
+      color: #28a745;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.checkout-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #0056b3;
+}
+.isEmpty{
+    width: 500px;
+    height: 500px;
+}
+.isload{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100%;
+    min-height: 100vh;
+     background-color: #f4f7fa; 
+}
+.fa-spinner {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ccc;
+  border-top: 5px solid #007bff; 
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.fa-spinner::before{
+    display: none;
+}
+
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+.Line{
+    width: 90%;
+    height: 1px;
+    background-color: #cec6c6;
+    margin: auto;
+}
+.Productimage{
+  width: 300px;
+ 
+}

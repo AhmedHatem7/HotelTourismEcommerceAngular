@@ -1,0 +1,779 @@
+@if (isLoading) {
+<div class="isload">
+    <i class="fa-solid fa-spinner"></i>
+    </div>
+}
+
+
+
+<div class="AllBody">
+<div class="mainSection">
+    <div class="bgg-black">
+  <div class="container ">
+<img src="./1170x60eng1.png" class="w-100" alt="">
+    </div> 
+    </div>
+  
+    <div class="underImage">
+       <div class="container">
+        <div class="row">
+        <div class="col-md-2 d-flex justify-content-center  ">
+     <div class="jumiaIcon">
+         <img src="./-jfaa.png" class="w-100" alt="">
+     </div>
+     <p class="sellInJumiaText ms-1">sell in Jumia</p>
+        </div>
+        <div class="col-md-1"></div>
+        <div class="col-md-6 d-flex justify-content-center centerNav ">
+            <div class="jumiaTitle ">Jumia</div>
+             <div class="jumiaIcon">
+         <img src="./-jfaa.png" class="w-100" alt="">
+     </div>
+        </div>
+        <div class="col-md-1"></div>
+        <div class="col-md-2 text-center mt-1">
+            <p><span class="EnglisText mt-3 text-muted">English <span>|</span> </span><i class="fas fa-flag"></i> </p>
+        </div>
+        </div>
+        
+       </div> 
+    </div>
+    <div class="thirdNavbar shadow-sm">
+        <div class="container">
+           <div class="row">
+             <div class="col-md-2 d-flex justify-content-center align-items-center">
+     <p class="jumiaThirsNavTitle mt-3  ">JUMIA</p>
+    <div class="thirdNavImage mb-2 ms-1">
+        <img src="./-jfaa.png" class="w-100" alt="">
+    </div>  
+        
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-6 d-flex  align-items-center mb-2 justify-content-center ">
+                <input type="text" placeholder="Search Product,Search By Category" class="w-75 p-2 rounded rounded-2  ">
+                <button class="btn SearchBtn p-2 ms-2 shadow-lg">Search</button>
+            </div>
+                        <div class="col-md-1"></div>
+                          <div class="col-md-2 d-flex justify-content-center align-items-center">
+     <p class="jumiaThirsNavTitle mt-3  ">JUMIA</p>
+    <div class="thirdNavImage mb-2 ms-1">
+        <img src="./-jfaa.png" class="w-100" alt="">
+    </div>  
+        
+            </div>
+           </div>
+        </div>
+    </div>
+  
+
+</div>
+                                      |
+
+<section class="SliderSection">
+    <div class="container secondSection">
+      <div class="home-layout pb-2">
+  <aside class="categories shadow-sm  rounded rounded-1">
+    <p class="ms-2 categoryMouse"><i class=" fas fa-tshirt text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(1)" >Fashion</span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-tablet-alt text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(2)">Phones & Tablets</span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-spa text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(4)">Health & Beauty </span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-couch text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(5)">Home & Furniture</span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-wrench text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(6)">Televisions & Audio</span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-baby text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(7)">Baby Products </span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-headphones text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(8)">Computing</span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-shopping-bag text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(9)">Supermarket </span></p>
+    <p class="ms-2 categoryMouse"><i class=" fas fa-th-list text-muted"></i><span class="ms-1" (click)="navigateToAllProductsByCategoryId(10)">Other categories </span></p>
+    
+  </aside>
+  <!-- <div>//////////////////////////////////////////</div> -->
+  <section class="slider ">
+   <div id="carouselExampleIndicators" class="carousel slide mt-2 w-100 " data-bs-ride="carousel"  data-bs-interval="2000">
+   <div class="carousel-indicators">
+     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+   </div>
+   <div class="carousel-inner">
+     <div class="carousel-item active">
+       <img src="./712x384EN.png" class="d-block x w-100" alt="...">
+     </div>
+     <div class="carousel-item">
+       <img src="./712x384eng.jpg" class="d-block x w-100" alt="...">
+     </div>
+     <div class="carousel-item">
+       <img src="./712X384ENG.png" class="d-block x w-100" alt="...">
+     </div>
+   </div>
+   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+     <span class="visually-hidden">Previous</span>
+   </button>
+   <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+     <span class="carousel-control-next-icon " aria-hidden="true"></span>
+     <span class="visually-hidden">Next</span>
+   </button>
+   
+ </div>
+  </section>
+  <!-- <div>//////////////////////////////////////////</div> -->
+<aside class="right-section">
+  <div class="right-top  rounded rounded-1 shadow-sm">
+    <div class="firstLine d-flex align-items-center  ms-2">
+<div class="image"> <img src="./-jfaa.png" class="w-100" alt=""></div>
+    <div class="ms-1 mt-3  ">
+        <h5>join jumia</h5>
+        <p>as a sales </p>
+    </div>
+    </div>
+   <div class="firstLine d-flex align-items-center  ms-2">
+<div class="image"> <img src="./111.png" class="w-100" alt=""></div>
+    <div class="ms-1 mt-3  ">
+        <h5>Sell on JuMIa </h5>
+        <p>And Grow Your Business </p>
+    </div>
+    </div>
+    <div class="firstLine d-flex align-items-center  ms-2">
+<div class="image"> <img src="./444.png" class="w-100" alt=""></div>
+    <div class="ms-1 mt-3  ">
+        <h5>Waranty</h5>
+        <p>On your purchases </p>
+    </div>
+    </div>
+    
+  </div>
+  <div class="right-bottom">
+    <img src="./218x184opy.png" class="w-100 rightbottomImg" alt="">
+  </div>
+</aside>
+
+</div>
+  
+    </div>
+
+
+</section>
+<!-- <div>////////////////wishlist//////////////////////////</div> -->
+<section class="KeepShopping  pt-2  ">
+  <div class="container KeepShoppingcontainer  ">
+    <div class="d-flex justify-content-between  align-items-center">
+      
+      <h3 class="ms-2 mt-2">Keep Shopping For</h3>
+        <div class="seeMore mt-2 " (click)=" navigateTowishlist()"><a>See All ></a></div> 
+       
+    </div>
+<div class="d-flex ">
+        @for (item of wishlist.slice(0,5); track $index) {
+          @if(wishlist.length>0){
+
+       
+          <div class="">
+            <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border border-1 " (click)="getProductDetails(item.productId)">
+             
+                <img [src]="'http://localhost:5158' + item.product.images[0].imageUrl"  class="card-img-top" alt="{{item.product.name}}">
+                <div class="sale">-10%</div>
+               <div class="card-body">
+               
+                <p class="card-text description">{{item.product.description.split(' ').slice(0,2 ).join(' ')}}...</p>
+                <div class="Price">EGP {{item.product.price}}</div>
+               <del>   <div class="Priceselling"> EGP {{(item.product.price * 1.1).toFixed(2)}}</div> </del>
+                 
+               
+                </div>   
+                   </div>
+                      </div>   
+      }
+                }
+     </div>
+  </div>
+   </section>
+<!-- <div>//////////////////////////////////////////</div> -->
+ <section class="YourSearch KeepShopping pb-2   ">
+  <div class="container mt-4 pt-2  pb-2 KeepShoppingcontainer YourSearchCon ">
+     <div class="text-center mb-3 YourSearchText">  <h3 class=" ">Your Search, Our Priority</h3> </div>
+    <div class="row">
+      <div class="col-md-6 p-1 image2">
+        <img src="./600x200double.png" class="w-100" alt="">
+      </div>
+      <div class="col-md-6 p-1 image2">
+            <img src="./600x200double1.png " class="w-100" alt="">
+      </div>
+    </div>
+   
+    <div class="d-flex justify-content-between mt-2  align-items-center ">
+     <div class="image">
+        <img src="./Artboard1.jpg" alt="">
+     </div>
+     <div class="image">
+        <img src="./Artboard2.jpg" alt="">
+     </div>
+     <div class="image">
+        <img src="./Artboard3.jpg" alt="">
+     </div>
+     <div class="image">
+        <img src="./Artboard4.jpg" alt="">
+     </div>
+     <div class="image">
+        <img src="./Artboard5.jpg" alt="">
+     </div>
+     <div class="image">
+        <img src="./Artboard6.jpg" alt="">
+     </div>
+    </div>
+  </div>
+ </section>
+<!-- <div>///////////////lowQuantity///////////////////////////</div> -->
+     @if (lowQuantity.length>0) {
+      
+       <section class="KeepShopping  pt-2  ">
+        <div class="container KeepShoppingcontainer  ">
+          <div class="d-flex justify-content-between  align-items-center">
+            
+            <h3 class="ms-2 mt-2">⚡ “Hurry Up, Limited Stock!”</h3>
+              
+             
+          </div>
+          
+      <div class="d-flex flex-wrap ">
+         
+              @for (item of lowQuantity; track $index) {
+                @if ((item.quantityInStock <= 6)) {
+                   <div class=" ">
+                  <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border border-1 " (click)="getProductDetails(item.id)">
+                   
+                      <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top" alt="{{item.name}}">
+                      <div class="sale">-10%</div>
+                     @if(item.inWishList) {
+                    <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+      
+                          
+                      } @else {
+                         <div class="Heart" (click)="AddTowishList(item.id,$event)" ><i class="fa-regular fa-heart"  (click)="AddTowishList(item.id,$event)"></i></div>
+                          
+                      }
+                     <div class="card-body">
+                     
+                      <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                      <div class="Price">EGP {{item.price}}</div>
+                     <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                       <div class="quantity d-flex justify-content-start  align-items-center">
+                        <div class="quantityTimer rounded rounded-pill">
+                          <div class="Timer"></div>
+                        </div>
+                        <div class="ms-2 text-muted">{{item.quantityInStock}} Item</div>
+                      </div>   
+                         </div>
+                         </div>
+                            </div>   
+      
+                }
+               
+                      }
+           </div>
+        </div>
+         </section>
+     }
+   <!-- <div>////////////////////fashion//////////////////////</div> -->
+      @if (fashion.length>0) {
+      
+        <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+          <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+          
+          <h5 class="ms-2 text-white   mt-2">Fashion</h5>
+              <div class="seeMoreInCategory" (click)="navigateToAllProductsByCategoryId(1)"><a>See All ></a></div> 
+           
+     
+        </div>
+      <div class="container KeepShoppingcontainer pt-2  ">
+     
+    
+        
+    <div class="d-flex mt-1">
+            @for (item of fashion; track $index) {
+              @if ((item.categoryName == 'Fashion')) {
+                 <div class="">
+                <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border  border-1 "(click)="getProductDetails(item.id)">
+                 
+                    <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                    <div class="sale">-10%</div>
+                      @if(item.inWishList) {
+                  <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+    
+                        
+                    } @else {
+                       <div class="Heart"  (click)="AddTowishList(item.id,$event)"><i class="fa-regular fa-heart" ></i></div>
+                        
+                    }
+                   <div class="card-body">
+                   
+                    <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                    <div class="Price">EGP {{item.price}}</div>
+                   <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                    
+                       </div>
+                       </div>
+                          </div>   
+    
+              }
+             
+                    }
+         </div>
+      </div>
+       </section>
+     }
+  <!-- <div>/////////////////phonesAndTablets/////////////////////////</div> -->
+      @if (phonesAndTablets.length>0) {
+      
+        <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+          <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+          
+          <h5 class="ms-2 text-white   mt-2">Phones & Tablets</h5>
+              <div class="seeMoreInCategory" (click)="navigateToAllProductsByCategoryId(2)"><a>See All ></a></div> 
+           
+     
+        </div>
+      <div class="container KeepShoppingcontainer pt-2  ">
+     
+    
+        
+    <div class="d-flex mt-1">
+            @for (item of phonesAndTablets ; track $index) {
+              @if ((item.categoryName == 'Phones & Tablets')) {
+                 <div class="">
+                <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border  border-1 " (click)="getProductDetails(item.id)">
+                 
+                    <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                    <div class="sale">-10%</div>
+                    @if(item.inWishList) {
+                  <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+    
+                        
+                    } @else {
+                       <div class="Heart"   (click)="AddTowishList(item.id,$event)"><i class="fa-regular fa-heart"  ></i></div>
+                        
+                    }
+                    
+                   <div class="card-body">
+                 
+                    <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                    <div class="Price">EGP {{item.price}}</div>
+                   <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                    
+                       </div>
+                       </div>
+                          </div>   
+    
+              }
+             
+                    }
+         </div>
+      </div>
+       </section>
+     }
+<!-- <div>//////////////////////////////////////////</div> -->
+   <!-- <div>//////////////////////////////////////////</div> -->
+ <section class="YourSearch KeepShopping pb-2   ">
+  <div class="container mt-4 pt-2  pb-2 KeepShoppingcontainer YourSearchCon ">
+     <div class="text-center mb-3 YourSearchText">  <h3 class=" ">Information To Know</h3> </div>
+   
+   
+    <div class="d-flex justify-content-between mt-2  align-items-center ">
+     <div class="image">
+        <img src="./CPR.gif" alt="">
+     </div>
+     <div class="image">
+        <img src="./DealsEN.png" alt="">
+     </div>
+     <div class="image">
+        <img src="./REEENG.gif" alt="">
+     </div>
+     <div class="image">
+        <img src="./AdidasEN.png" alt="">
+     </div>
+     <div class="image">
+        <img src="./NewEN.gif" alt="">
+     </div>
+     <div class="image">
+        <img src="./eng.gif" alt="">
+     </div>
+    </div>
+  </div>
+ </section>
+   
+    <!-- <div>///////////////////HealthAndBeauty///////////////////////</div> -->
+     @if (HealthAndBeauty.length>0) {
+      
+       <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+         <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+         
+         <h5 class="ms-2 text-white   mt-2">Health & Beauty</h5>
+             <div class="seeMoreInCategory" (click)="navigateToAllProductsByCategoryId(4)"><a>See All ></a></div> 
+          
+    
+       </div>
+     <div class="container KeepShoppingcontainer pt-2  ">
+    
+   
+       
+   <div class="d-flex mt-1">
+           @for (item of HealthAndBeauty; track $index) {
+             @if ((item.categoryName == 'Health & Beauty')) {
+                <div class="">
+               <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border  border-1 " (click)="getProductDetails(item.id)">
+                
+                   <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                   <div class="sale">-10%</div>
+                   @if(item.inWishList) {
+                 <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+   
+                       
+                   } @else {
+                      <div class="Heart"  (click)="AddTowishList(item.id,$event)"><i class="fa-regular fa-heart" ></i></div>
+                       
+                   }
+                  <div class="card-body">
+                  
+                   <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                   <div class="Price">EGP {{item.price}}</div>
+                  <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                   
+                      </div>
+                      </div>
+                         </div>   
+   
+             }
+            
+                   }
+        </div>
+     </div>
+      </section>
+     }
+  <!-- <div>//////////////////////////////////////////</div> -->
+    
+  <!-- <div>/////////////////////HomeAndFurniture/////////////////////</div> -->
+      @if (HomeAndFurniture.length>0) {
+      
+        <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+          <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+          
+          <h5 class="ms-2 text-white   mt-2">Home & Furniture</h5>
+              <div class="seeMoreInCategory" (click)="navigateToAllProductsByCategoryId(5)"><a>See All ></a></div> 
+           
+     
+        </div>
+      <div class="container KeepShoppingcontainer pt-2  ">
+     
+    
+        
+    <div class="d-flex mt-1">
+            @for (item of HomeAndFurniture; track $index) {
+              @if ((item.categoryName == 'Home & Furniture')) {
+                 <div class="">
+                <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border  border-1 " (click)="getProductDetails(item.id)">
+                 
+                    <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                    <div class="sale">-10%</div>
+                     @if(item.inWishList) {
+                  <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+    
+                        
+                    } @else {
+                       <div class="Heart"  (click)="AddTowishList(item.id,$event)"><i class="fa-regular fa-heart" ></i></div>
+                        
+                    }
+                   <div class="card-body">
+                   
+                    <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                    <div class="Price">EGP {{item.price}}</div>
+                   <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                    
+                       </div>
+                       </div>
+                          </div>   
+    
+              }
+             
+                    }
+         </div>
+      </div>
+       </section>
+     }
+  <!-- <div>//////////////////////////////////////////</div> -->
+      <!-- <div>//////////////////////////////////////////</div> -->
+ <section class="YourSearch KeepShopping pb-2   ">
+  <div class="container mt-4 pt-2  pb-2 KeepShoppingcontainer YourSearchCon ">
+     <div class="text-center mb-3 YourSearchText">  <h3 class=" ">Our Parteners</h3> </div>
+   
+   
+    <div class="d-flex justify-content-start ms-5 mt-2  align-items-center ">
+     <div class=" parimg">
+        <img src="./Honor.png" alt="">
+     </div>
+     <div class=" parimg">
+        <img src="./Realme.png" alt="">
+     </div>
+     <div class="">
+        <img src="./Xiaomi.png" alt="">
+     </div>
+     <div class="">
+        <img src="./Samsung.png" alt="">
+     </div>
+    
+    </div>
+  </div>
+ </section>
+   
+    <!-- <div>//////////////////////////////////////////</div> -->
+   
+    <!-- <div>//////////////////////TelevisionsAudio////////////////////</div> -->
+      @if (TelevisionsAudio.length>0) {
+      
+        <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+          <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center " >
+          
+          <h5 class="ms-2 text-white   mt-2" (click)="navigateToAllProductsByCategoryId(6)">Televisions & Audio</h5>
+              <div class="seeMoreInCategory"><a>See All ></a></div> 
+           
+     
+        </div>
+      <div class="container KeepShoppingcontainer pt-2  ">
+     
+    
+        
+    <div class="d-flex mt-1">
+            @for (item of TelevisionsAudio; track $index) {
+              @if ((item.categoryName == 'Televisions & Audio')) {
+                 <div class="">
+                <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border  border-1 " (click)="getProductDetails(item.id)">
+                
+                    <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                    <div class="sale">-10%</div>
+                 @if(item.inWishList) {
+                  <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+    
+                        
+                    } @else {
+                       <div class="Heart"  (click)="AddTowishList(item.id,$event)" ><i class="fa-regular fa-heart" ></i></div>
+                        
+                    }
+                   <div class="card-body">
+                   
+                    <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                    <div class="Price">EGP {{item.price}}</div>
+                   <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                    
+                       </div>
+                       </div>
+                          </div>   
+    
+              }
+             
+                    }
+         </div>
+      </div>
+       </section>
+     }
+    
+  <!-- <div>//////////////////////////////////////////</div> -->
+   
+     <!-- <div>/////////////////////BabyProducts/////////////////////</div> -->
+    
+      @if (BabyProducts.length>0) {
+      
+        <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+          <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+          
+          <h5 class="ms-2 text-white   mt-2">Baby Products</h5>
+              <div class="seeMoreInCategory" (click)="navigateToAllProductsByCategoryId(7)"><a>See All ></a></div> 
+           
+     
+        </div>
+      <div class="container KeepShoppingcontainer pt-2  ">
+     
+    
+        
+    <div class="d-flex mt-1">
+            @for (item of BabyProducts; track $index) {
+              @if ((item.categoryName == 'Baby Products')) {
+                 <div class="">
+                <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border  border-1 " (click)="getProductDetails(item.id)">
+                 
+                    <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                    <div class="sale">-10%</div>
+                     @if(item.inWishList) {
+                  <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+    
+                        
+                    } @else {
+                       <div class="Heart" (click)="AddTowishList(item.id,$event)" ><i class="fa-regular fa-heart" ></i></div>
+                        
+                    }
+                   <div class="card-body">
+                   
+                    <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                    <div class="Price">EGP {{item.price}}</div>
+                   <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                    
+                       </div>
+                       </div>
+                          </div>   
+    
+              }
+             
+                    }
+         </div>
+      </div>
+       </section>
+     }
+  <!-- <div>//////////////////////////////////////////</div> -->
+   <!-- <div>////////////////////Computing//////////////////////</div> -->
+     @if (Computing.length>0) {
+      
+       <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+         <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+         
+         <h5 class="ms-2 text-white   mt-2" (click)="navigateToAllProductsByCategoryId(8)">Computing</h5>
+             <div class="seeMoreInCategory"><a>See All ></a></div> 
+          
+    
+       </div>
+     <div class="container KeepShoppingcontainer pt-2  ">
+    
+   
+       
+   <div class="d-flex mt-1">
+           @for (item of Computing; track $index) {
+             @if ((item.categoryName == 'Computing')) {
+                <div class="">
+               <div class="card shadow-sm mb-3 ms-2 shadow-sm position-relative border  border-1 "(click)="getProductDetails(item.id)">
+                
+                   <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                   <div class="sale">-10%</div>
+                   @if(item.inWishList) {
+                 <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+   
+                       
+                   } @else {
+                      <div class="Heart" (click)="AddTowishList(item.id,$event)" ><i class="fa-regular fa-heart" ></i></div>
+                       
+                   }
+                  <div class="card-body">
+                  
+                   <p class="card-text description">{{item.description.split(' ').slice(0, 4).join(' ')}}...</p>
+                   <div class="Price">EGP {{item.price}}</div>
+                  <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                   
+                      </div>
+                      </div>
+                         </div>   
+   
+             }
+            
+                   }
+        </div>
+     </div>
+      </section>
+     }
+  <!-- <div>//////////////////////////////////////////</div> -->
+   <!-- <div>//////////////////Supermarket////////////////////////</div> -->
+     @if (Supermarket.length>0) {
+      
+       <section class="KeepShopping  pb-5 pt-2  mt-4  Phones&Tablets">
+         <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+         
+         <h5 class="ms-2 text-white   mt-2">Supermarket</h5>
+             <div class="seeMoreInCategory" (click)="navigateToAllProductsByCategoryId(9)"><a>See All ></a></div> 
+          
+    
+       </div>
+     <div class="container KeepShoppingcontainer pt-2  ">
+    
+   
+       
+   <div class="d-flex mt-1">
+           @for (item of Supermarket; track $index) {
+             @if ((item.categoryName == 'Supermarket')) {
+                <div class="">
+               <div class="card shadow-sm  mb-3 ms-2 shadow-sm position-relative border  border-1 " (click)="getProductDetails(item.id)" >
+                
+                   <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}" >
+                   <div class="sale">-10%</div>
+                 @if(item.inWishList) {
+                 <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+   
+                       
+                   } @else {
+                      <div class="Heart"  (click)="AddTowishList(item.id,$event)"><i class="fa-regular fa-heart" ></i></div>
+                       
+                   }
+                  <div class="card-body">
+                  
+                   <p class="card-text description">{{item.description.split(' ').slice(0, 4).join(' ')}}...</p>
+                   <div class="Price">EGP {{item.price}}</div>
+                  <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                   
+                      </div>
+                      </div>
+                   
+                         </div>   
+   
+             }
+            
+                   }
+        </div>
+     </div>
+      </section>
+     }
+  <!-- <div>//////////////////////////////////////////</div> -->
+   <!-- <div>/////////////////////Othercategories/////////////////////</div> -->
+    @if (Othercategories.length>0) {
+       <section class="KeepShopping  pt-2  mt-4  Phones&Tablets">
+      <div class="d-flex justify-content-between rounded container  rounded-1 categoryHead align-items-center ">
+      
+      <h5 class="ms-2 text-white   mt-2" >Other categories</h5>
+          <div class="seeMoreInCategory" (click)="navigateToAllProductsByCategoryId(10)"><a>See All ></a></div> 
+       
+ 
+    </div>
+  <div class="container KeepShoppingcontainer pt-2  ">
+  
+
+    
+<div class="d-flex mt-1">
+        @for (item of Othercategories; track $index) {
+          @if ((item.categoryName == 'Other categories')) {
+             <div class="">
+             <div class="card shadow-sm  mb-3 ms-2 shadow-sm position-relative border  border-1 " (click)="getProductDetails(item.id)" >
+             
+                <img [src]="'http://localhost:5158' + item.images[0].imageUrl"  class="card-img-top " alt="{{item.name}}">
+                <div class="sale">-10%</div>
+              @if(item.inWishList) {
+                 <div class="Heart2" (click)="deleteIteminWishlist(item.id,$event,item)"> <i class="fa-solid fa-heart "></i></div>  
+   
+                       
+                   } @else {
+                      <div class="Heart"  (click)="AddTowishList(item.id,$event)"><i class="fa-regular fa-heart" ></i></div>
+                       
+                   }
+               <div class="card-body">
+               
+                <p class="card-text description">{{item.description.split(' ').slice(0, 2).join(' ')}}...</p>
+                <div class="Price">EGP {{item.price}}</div>
+               <del>   <div class="Priceselling"> EGP {{(item.price * 1.1).toFixed(2)}}</div> </del>
+                
+                   </div>
+                   </div>
+                      </div>   
+
+          }
+         
+                }
+     </div>
+  </div>
+   </section>
+     }
+   
+  <!-- <div>//////////////////////////////////////////</div> -->
+    
+ 
+  <div  *ngIf="isScrolled" class="scroll d-flex justify-content-center align-items-center" (click)="scrollup()"><i class="fa-solid fa-arrow-up text-warning"></i></div>
+   
+ </div> 

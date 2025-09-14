@@ -1,0 +1,52 @@
+<div class="hotel-container">
+  <div class="hotel-header">
+    <div class="d-flex justify-content-between align-items-center">
+      <h1>{{ place.name.charAt(0).toUpperCase() + place.name.slice(1) }} <span class="stars">★★★★★★★</span></h1>
+      <h4 class="text-primary ">price : <span class="text-primary">{{place.ticketPrice}}$</span></h4>
+
+
+    </div>
+         
+    <div class="location">
+      <i class="fas fa-map-marker-alt"></i>
+      {{ place.city }} • {{ place.latitude }}, {{ place.longitude }}
+    </div>
+
+  </div>
+    <div class="row container">
+        <div class="hotel-main d-flex justify-content-between ">
+    <!-- Main Hotel Image -->
+     <div class="col-md-6">
+  <div class="hotel-image-gallery">
+      <div class="main-image">
+        <img [src]="'./' + place.imagesUrl[0]" alt="{{ place.name }}">
+      </div>
+    </div>
+     </div>
+  
+  <div class="col-md-6 ">
+          <h2 class="text-primary ms-3">About <span >{{ place.name.charAt(0).toUpperCase() + place.name.slice(1)}}</span></h2>
+      <p class="ms-3 mt-4 lh-lg">{{ place.description }}</p>
+         <div class="hotel-info">
+    
+     <div class="contact-info ms-2 mt-3">
+        <h3>Contact Information</h3>
+        <p><i class="fas fa-phone"></i> {{ place.phone }}</p>
+        <p><i class="fas fa-map-pin"></i> {{ place.address }}</p>
+      </div>
+      
+    
+    </div>
+      </div>
+
+    <!-- Hotel Description -->
+ 
+   
+   
+
+
+  </div>
+      <button class="btn btnbooking w-100" (click)="gotoBookingForm(place.id)">Booking Tickets Now</button>
+    </div>
+
+

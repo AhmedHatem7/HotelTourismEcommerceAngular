@@ -1,0 +1,40 @@
+<!--  (ngSubmit)="onSubmit()" -->
+ <div class="body">
+<form class="booking-place-form form-control  py-2  w-75 m-auto mt-5" [formGroup]="AddNewProduct" >
+    <label for="Name">
+    Name
+    </label>
+    <input type="text" id="Name" formControlName="Name" class="form-control" required>
+   
+     <label for="Description">
+    Description
+    </label>
+    <input type="text" id="Description" formControlName="Description" class="form-control" >
+
+     <label for="Price">
+   price
+    </label>
+    <input type="number" id="Price" formControlName="Price" class="form-control" >
+     <label for="QuantityInStock">
+    Quantity In Stock
+    </label>
+    <input type="number" id="QuantityInStock" formControlName="QuantityInStock" class="form-control" >
+    category
+     <select  class="form-control ">
+        <option value="">f</option>
+        <option value="">f</option>
+        <option value="">f</option>
+        <option value="">f</option>
+        <option value="">f</option>
+     </select>
+       <label for="Images">
+   Images
+    </label>
+    <input type="file" id="Images" formControlName="Images" class="form-control" >
+
+
+
+
+    <button class="btn mt-2 btn-primary d-block ms-auto">Add </button>
+</form>
+</div>

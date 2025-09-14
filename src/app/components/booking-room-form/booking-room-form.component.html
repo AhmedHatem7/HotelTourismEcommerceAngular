@@ -1,0 +1,38 @@
+<!-- <h5>[formGroup]="booking" (ngSubmit)="onSubmit()"</h5> -->
+<div class="row  x mx-auto w-75 shadow-sm mt-5 "  >
+    <div class="col-md-12">
+   <form class="booking-room-form form-control py-2 w-50 m-auto " [formGroup]="booking" (ngSubmit)="onSubmit()" >
+    <label for="checkIn">start Date</label>
+    <input type="datetime-local" id="checkIn" formControlName="checkIn" class="form-control" required>
+    <div *ngIf="booking.get('checkIn')?.hasError('required')&&booking.get('checkIn')?.touched">
+      <div class="alert alert-danger mt-1 w-100">
+        Check-in time is required
+      </div>
+    </div>
+    <div *ngIf="booking.hasError('fromBeforeNow') && booking.get('checkIn')?.touched"
+         class="alert alert-danger">
+       Check-in date must be after current time
+    </div>
+     <label for="checkOut">End Date</label>
+    <input type="datetime-local" id="checkOut" formControlName="checkOut" class="form-control" required>
+    <div *ngIf="booking.get('checkOut')?.hasError('required')&&booking.get('checkOut')?.touched">
+      <div class="alert alert-danger mt-1 w-100">
+        Check-out time is required
+      </div>
+    </div>
+    <div *ngIf="booking.hasError('toBeforeNow') && booking.get('checkOut')?.touched"
+         class="alert alert-danger">
+       Check-out date must be after current time
+    </div>
+    <div *ngIf="booking.hasError('toBeforeFrom') && booking
+.get('checkOut')?.touched"
+         class="alert alert-danger">
+       Check-out date must be after check-in date
+    </div>
+
+
+
+     <button type="submit" class="btn btn-primary d-block ms-auto mt-3">Booking Now</button>
+   </form>
+    </div>
+</div>
